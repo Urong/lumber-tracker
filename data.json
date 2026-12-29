@@ -4,11 +4,6 @@
     "url": "https://www.rona.ca/en/product/4-in-x-4-in-x-10-ft-western-red-cedar-rcd4410ap-10555019",
     "readings": [
       {
-        "timestamp": "2026-09-29T03:59:35.844068+00:00",
-        "raw": null,
-        "price": null
-      },
-      {
         "timestamp": "2026-09-29T17:22:11.058790+00:00",
         "raw": null,
         "price": null
@@ -900,6 +895,11 @@
       },
       {
         "timestamp": "2026-12-28T21:51:17.698649+00:00",
+        "raw": null,
+        "price": null
+      },
+      {
+        "timestamp": "2026-12-29T05:46:57.057782+00:00",
         "raw": null,
         "price": null
       }
